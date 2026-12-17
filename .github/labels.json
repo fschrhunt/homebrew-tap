@@ -1,0 +1,25 @@
+{
+  "areas": {
+    "tap": {
+      "description": "tap's formula",
+      "paths": ["Formula/tap.rb"]
+    },
+    "drif": {
+      "description": "drif's formula",
+      "paths": ["Formula/drif.rb"]
+    },
+    "rmt": {
+      "description": "rmt's formula",
+      "paths": ["Formula/rmt.rb"]
+    },
+    "search": {
+      "description": "search's formula",
+      "paths": ["Formula/search.rb"]
+    },
+    "mux": {
+      "description": "mux's formula",
+      "paths": ["Formula/mux.rb"]
+    }
+  },
+  "platforms": ["macOS", "Linux"]
+}
