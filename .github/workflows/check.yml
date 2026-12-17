@@ -1,0 +1,40 @@
+# Installs and tests every formula on macOS and Linux, the way people will, so a
+# release that commits a broken formula is caught at once. Runs on every change to
+# main, on pull requests, and on demand.
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  formulas:
+    name: Formulas on ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      # Sets up Homebrew and taps this checkout as fschrhunt/tap.
+      - uses: Homebrew/actions/setup-homebrew@0b16b605ebbe8881267b416ec353d8c56db035f2 # main
+        with:
+          core: false
+          cask: false
+      - name: Install, test and audit each formula
+        run: |
+          set -euo pipefail
+          brew style fschrhunt/tap
+          for file in Formula/*.rb; do
+            formula="fschrhunt/tap/$(basename "$file" .rb)"
+            brew install "$formula"
+            brew test "$formula"
+            brew audit --strict "$formula"
+          done
