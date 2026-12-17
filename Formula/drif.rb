@@ -13,23 +13,23 @@ class Drif < Formula
 
   on_macos do
     on_arm do
-      url 'https://github.com/fschrhunt/drif/releases/download/v0.1.1/drif_v0.1.1_darwin_arm64.tar.gz'
-      sha256 '86fe343f9992d1e8c2921b67020696ae21868c6ad6377f947e161dae02a9f41e'
+      url "https://github.com/fschrhunt/drif/releases/download/v0.1.1/drif_v0.1.1_darwin_arm64.tar.gz"
+      sha256 "86fe343f9992d1e8c2921b67020696ae21868c6ad6377f947e161dae02a9f41e"
     end
     on_intel do
-      url 'https://github.com/fschrhunt/drif/releases/download/v0.1.1/drif_v0.1.1_darwin_amd64.tar.gz'
-      sha256 'd610671901bce299293714f9e1d27c2fb4f0c1adfdbdc3b66538588c16b7c518'
+      url "https://github.com/fschrhunt/drif/releases/download/v0.1.1/drif_v0.1.1_darwin_amd64.tar.gz"
+      sha256 "d610671901bce299293714f9e1d27c2fb4f0c1adfdbdc3b66538588c16b7c518"
     end
   end
 
   on_linux do
     on_arm do
-      url 'https://github.com/fschrhunt/drif/releases/download/v0.1.1/drif_v0.1.1_linux_arm64.tar.gz'
-      sha256 'a8c3f647d6e2886e02bee5798fdcace065ba6e9afed7b1c2c8100de415f487ba'
+      url "https://github.com/fschrhunt/drif/releases/download/v0.1.1/drif_v0.1.1_linux_arm64.tar.gz"
+      sha256 "a8c3f647d6e2886e02bee5798fdcace065ba6e9afed7b1c2c8100de415f487ba"
     end
     on_intel do
-      url 'https://github.com/fschrhunt/drif/releases/download/v0.1.1/drif_v0.1.1_linux_amd64.tar.gz'
-      sha256 'a955cefd9cc2df98cb3978eb47dd4a3f6ac5c0cb4397eb51d66556078bb621f5'
+      url "https://github.com/fschrhunt/drif/releases/download/v0.1.1/drif_v0.1.1_linux_amd64.tar.gz"
+      sha256 "a955cefd9cc2df98cb3978eb47dd4a3f6ac5c0cb4397eb51d66556078bb621f5"
     end
   end
 
@@ -45,6 +45,6 @@ class Drif < Formula
   end
 
   test do
-    assert_equal 'v0.1.1', shell_output("#{bin}/drif --version").strip.split.last
+    assert_equal "v0.1.1", shell_output("#{bin}/drif --version").strip.split.last
   end
 end
