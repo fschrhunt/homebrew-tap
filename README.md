@@ -19,7 +19,7 @@ reach this tap.
 ## How formulas get here
 
 Each tool's release writes its formula and commits it here with
-[`release/formula`](https://github.com/fschrhunt/actions#release), so a
+[`release/formula`](https://github.com/arocomputer/actions/tree/main/release), so a
 formula always matches a published release and its checksums. Don't edit them
 by hand: change the formula script in the tool's repository
 (`.github/release/formula.sh`), and its next release brings the change.
