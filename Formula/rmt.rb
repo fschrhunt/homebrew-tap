@@ -13,23 +13,23 @@ class Rmt < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/fschrhunt/rmt/releases/download/v0.2.1/rmt_v0.2.1_darwin_arm64.tar.gz"
-      sha256 "1020c573a35919136d46a9abfc65377e280be6cf2d0ef394f534c058c8593f92"
+      url "https://github.com/fschrhunt/rmt/releases/download/v0.2.2/rmt_v0.2.2_darwin_arm64.tar.gz"
+      sha256 "3a9fd314744cdeebf8244afdeaa0165e4f0234dc3e75625fd7fc58fab4f2d1c6"
     end
     on_intel do
-      url "https://github.com/fschrhunt/rmt/releases/download/v0.2.1/rmt_v0.2.1_darwin_amd64.tar.gz"
-      sha256 "d5c9e8f7a444eeeb3489d136aec7f4cc1c131e288790f78dd06c52971cbfc75b"
+      url "https://github.com/fschrhunt/rmt/releases/download/v0.2.2/rmt_v0.2.2_darwin_amd64.tar.gz"
+      sha256 "9ce42b0b8d213c9d3dd509e60825423c40ae652fe39e1ebec8326037a8761d86"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/fschrhunt/rmt/releases/download/v0.2.1/rmt_v0.2.1_linux_arm64.tar.gz"
-      sha256 "fc5249129203fd5b91e24e19d1fb32748f604530eda4fc1030375f8b6b8aac9e"
+      url "https://github.com/fschrhunt/rmt/releases/download/v0.2.2/rmt_v0.2.2_linux_arm64.tar.gz"
+      sha256 "b77edc8032d88b4534878f0855ca03c6ccf48c9d554e7b7cd57fbcb44cc5633b"
     end
     on_intel do
-      url "https://github.com/fschrhunt/rmt/releases/download/v0.2.1/rmt_v0.2.1_linux_amd64.tar.gz"
-      sha256 "cdccf66dd1b3b4737330c4d102f353e30c36c2d719ecb672abc918c66f41be16"
+      url "https://github.com/fschrhunt/rmt/releases/download/v0.2.2/rmt_v0.2.2_linux_amd64.tar.gz"
+      sha256 "563903e16c5624f0cc1b267e95e21114717e7b5142b448bfd5ceccb98aa7ab8f"
     end
   end
 
